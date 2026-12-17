@@ -1,0 +1,66 @@
+{
+  "info": {
+    "name": "Produtos API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Cadastrar",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/produtos",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Teclado\",\n  \"preco\": 149.90,\n  \"marca\": \"Logitech\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Listar",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/produtos",
+        "header": []
+      }
+    },
+    {
+      "name": "Buscar",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/produtos/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Alterar",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/produtos/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Teclado\",\n  \"preco\": 129.90,\n  \"marca\": \"Logitech\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Excluir",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/produto/1",
+        "header": []
+      }
+    }
+  ]
+}
